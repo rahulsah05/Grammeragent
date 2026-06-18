@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 224 71% 98%;
+  --fg: 224 47% 11%;
+  --panel: 0 0% 100%;
+  --panel-fg: 224 47% 11%;
+  --border: 220 16% 88%;
+  --accent: 214 95% 55%;
+  --accent-fg: 210 40% 98%;
+  --muted: 220 14% 95%;
+  --muted-fg: 215 16% 47%;
+  --ring: 214 95% 55%;
+}
+
+.dark {
+  --bg: 222 47% 7%;
+  --fg: 210 40% 98%;
+  --panel: 222 47% 11%;
+  --panel-fg: 210 40% 98%;
+  --border: 217 33% 18%;
+  --accent: 198 93% 60%;
+  --accent-fg: 222 47% 7%;
+  --muted: 217 33% 15%;
+  --muted-fg: 215 20% 68%;
+  --ring: 198 93% 60%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(43, 108, 255, 0.16), transparent 30%),
+    radial-gradient(circle at top right, rgba(16, 185, 129, 0.12), transparent 24%),
+    linear-gradient(180deg, hsl(var(--bg)), hsl(var(--bg)));
+  color: hsl(var(--fg));
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.28);
+}
+
+.glass {
+  background: color-mix(in srgb, hsl(var(--panel)) 84%, transparent);
+  backdrop-filter: blur(16px);
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

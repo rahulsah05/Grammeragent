@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "demo@example.com",
+      "password": "DemoPass123!",
+      "full_name": "Demo User"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Avery Chen",
+      "preferred_tone": "professional",
+      "notes": "Prefers concise, direct communication."
+    }
+  ]
+}
